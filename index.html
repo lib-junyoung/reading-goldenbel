@@ -524,9 +524,9 @@ body.phone #edDone{padding:11px;font-size:17px;border-radius:12px}
 
           <section class="tpane" data-pane="write">
             <header><h2>✍️ 문제 내기</h2><p>문제를 쓰고 <b>[문제 내기]</b>를 누르세요. 학생들은 화이트보드에 손글씨·그림으로 답을 쓰고, 선생님이 보드를 보며 채점해요.</p></header>
-            <div class="field"><label>① 문제</label><textarea id="cText" placeholder="예) 산업혁명의 계기가 된, 수증기의 힘으로 움직이는 기관은?"></textarea></div>
-            <div class="field"><label id="cAnsL">② 정답 <em>(채점할 때 참고 · 채점 후 화면에 표시 · 여러 개면 / 로 구분)</em></label><input id="cAns" placeholder="예) 증기기관"></div>
-            <div class="field"><label>③ 해설 <em>(선택 · 채점 후 전광판에 표시)</em></label><input id="cExp" placeholder="예) 증기기관은 공장과 교통의 동력을 바꿨어요."></div>
+            <div class="field"><label>① 문제</label><textarea id="cText" placeholder="예) 「어린 왕자」에서 어린 왕자가 정성껏 돌본 꽃은?"></textarea></div>
+            <div class="field"><label id="cAnsL">② 정답 <em>(채점할 때 참고 · 채점 후 화면에 표시 · 여러 개면 / 로 구분)</em></label><input id="cAns" placeholder="예) 장미"></div>
+            <div class="field"><label>③ 해설 <em>(선택 · 채점 후 전광판에 표시)</em></label><input id="cExp" placeholder="예) 어린 왕자는 자기 별에서 장미꽃 한 송이를 소중히 돌봤어요."></div>
             <div class="field"><label>④ 제한시간</label><div class="durChips"></div></div>
             <button class="btn g bigBtn" id="cQ">📝 문제 내기</button>
           </section>
@@ -548,14 +548,14 @@ body.phone #edDone{padding:11px;font-size:17px;border-radius:12px}
               <div class="card2">
                 <h4>한 문제씩 만들기</h4>
                 <div class="field"><label>문제</label><textarea id="mQ" placeholder="예) 「흥부와 놀부」에서 제비가 물어다 준 씨앗은 무엇일까?"></textarea></div>
-                <div class="field"><label id="mAnsL">정답 <em>(채점할 때 참고)</em></label><input id="mA" placeholder="예) 되먹임 / 피드백"></div>
-                <div class="field"><label>해설 <em>(선택)</em></label><input id="mE" placeholder="예) 결과를 보고 다시 조정하는 단계예요."></div>
+                <div class="field"><label id="mAnsL">정답 <em>(채점할 때 참고)</em></label><input id="mA" placeholder="예) 박씨 / 박"></div>
+                <div class="field"><label>해설 <em>(선택)</em></label><input id="mE" placeholder="예) 흥부가 치료해 준 제비가 박씨를 물어다 주었어요."></div>
                 <button class="btn g bigBtn" id="mAdd">＋ 내 문제에 저장</button>
               </div>
               <div class="card2">
                 <h4>여러 문제 한 번에 붙여넣기</h4>
                 <p class="hintTxt">한 줄에 한 문제씩 적어요.<br><code>문제 | 정답 | 해설</code> (해설은 빼도 돼요)</p>
-                <textarea id="mBulk" class="bulk" placeholder="되먹임의 다른 말은? | 피드백 | 결과를 보고 고쳐요&#10;미래의 이동 수단을 그려 보세요 | 자유롭게"></textarea>
+                <textarea id="mBulk" class="bulk" placeholder="「어린 왕자」에 나오는 꽃은? | 장미 | 소중히 돌본 꽃이에요&#10;가장 좋아하는 책의 한 장면을 그려 보세요 | 자유롭게"></textarea>
                 <button class="btn bigBtn" id="mBulkAdd">📋 한 번에 저장</button>
               </div>
             </div>
@@ -1077,7 +1077,7 @@ function teacherTick(){
 
 /* ---------- 봇 (데모 테스트) ---------- */
 const BOT_NAMES = ['민준','서연','도윤','하은','지호','수아','예준','지유','시우','하린','주원','서윤','건우','채원','우진','지안','현우','다은','선우','유나','연우','소율','은우','예린','정우','가윤','태윤','나은','준서','윤서'];
-const BOT_WRONG = ['기계', '과학', '전기', '모름', '컴퓨터', '도구', '에너지', '로봇', '?', '엔진'];
+const BOT_WRONG = ['모름', '책', '이야기', '도서관', '그림', '글자', '?', '음…', '몰라요', '쉿'];
 function addBots(n){
   for (let i=0; i<n; i++){
     const id = 'bot' + uid(), sp = randomSpawn();
