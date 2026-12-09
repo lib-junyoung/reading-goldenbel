@@ -408,7 +408,6 @@ body.phone #edDone{padding:11px;font-size:17px;border-radius:12px}
     </div>
     <div class="err" id="err"></div>
     <div class="mode" id="modeInfo"></div>
-    <div class="credit">made by <b>공학하는 기술쌤</b></div>
   </div>
 </div>
 
@@ -434,7 +433,6 @@ body.phone #edDone{padding:11px;font-size:17px;border-radius:12px}
   <div id="qbar" hidden><span id="qbNum">Q1</span><span id="qbText"></span><span id="qbTime">15</span></div>
   <div class="chip" id="hint" hidden>방향키·바닥 클릭으로 이동 · 드래그: 회전 · 우클릭 드래그/두 손가락: 시점 이동 · 휠: 확대 · 1~8 동작</div>
   <div id="toast"></div>
-  <div id="wm">공학하는 기술쌤</div>
   <div id="emoteBar" hidden></div>
   <button id="emoToggle" title="동작">😊</button>
   <div id="joy"><div class="knob"></div></div>
@@ -639,7 +637,7 @@ const FIREBASE_CONFIG = {                 // 우리 학급 전용 Firebase 프�
 const TEACHER_PASSWORD = '1234';          // 교사 처음(기본) 비밀번호 — ⚙️ 설정에서 바꾸면 이 컴퓨터에는 바꾼 값이 먼저 쓰여요
 const PW_KEY = 'goldenbell_pw';
 function teacherPw(){ try { return localStorage.getItem(PW_KEY) || TEACHER_PASSWORD; } catch { return TEACHER_PASSWORD; } }
-const SCHOOL_NAME = '공학하는 기술쌤';
+const SCHOOL_NAME = '';   // 간판 오른쪽에 보일 이름 (⚙️ 설정 › 강당 문구에서 바꿔요)
 
 /* ---------- 강당 문구 (⚙️ 설정 › 강당 문구에서 바꿔요) ---------- */
 var LIVE = [];                                   // 문구가 바뀌면 다시 그릴 3D 글자판들
